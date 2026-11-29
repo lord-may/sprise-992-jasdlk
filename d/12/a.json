@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-81.2201,28.30804],"type":"Point"},"properties":{"cause":{"orig":""},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"En route","ES-ES":"En Ruta","es-US":"En Ruta","orig":"G"},"cust_a":{"val":7},"etr":"2026-11-29T19:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-11-29T15:33:58Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-81.47079,28.57058],"type":"Point"},"properties":{"cause":{"orig":""},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"En route","ES-ES":"En Ruta","es-US":"En Ruta","orig":"G"},"cust_a":{"mask":5,"val":4},"etr":"2026-11-29T18:15:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-11-29T15:47:07Z","title":"Area Outage"},"type":"Feature"}
 ]}
