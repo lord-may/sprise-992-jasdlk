@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-80.751115,35.861706],[-80.751025,35.862077],[-80.751124,35.861881],[-80.751115,35.861706]]],"type":"Polygon"},{"coordinates":[-80.751088,35.861888],"type":"Point"}],"type":"GeometryCollection"},"properties":{"estimateTime":1796072400000,"id":"455217","lifeCycleStatus":"Crew On Site","nbrOut":3,"planned":true,"timeOff":1796052012285},"type":"Feature"},
 {"geometry":{"coordinates":[-81.240104,35.858699],"type":"Point"},"properties":{"estimateTime":1796079600000,"id":"455236","nbrOut":1,"planned":false,"timeOff":1796066165000},"type":"Feature"},
-{"geometry":{"coordinates":[-80.010274,35.818916],"type":"Point"},"properties":{"estimateTime":1796081400000,"id":"455239","nbrOut":1,"planned":false,"timeOff":1796068299314},"type":"Feature"}
+{"geometry":{"coordinates":[-80.010274,35.818916],"type":"Point"},"properties":{"estimateTime":1796081400000,"id":"455239","lifeCycleStatus":"Crew Enroute","nbrOut":1,"planned":false,"timeOff":1796068299314},"type":"Feature"}
 ]}
