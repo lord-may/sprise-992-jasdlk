@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-80.091199,26.626605],"type":"Point"},"properties":{"cause":"Maintenance","code":"110","crewAssigned":false,"customersOutInitially":16,"customersOutNow":16,"customersRestored":0,"estimatedTimeOfRestoral":"2026-11-30T12:14:39-05:00","isPlanned":true,"outageEndTime":null,"outageModifiedTime":"2026-11-30T09:22:48.29-05:00","outageName":"TF-75-C 1068 MANOR DR","outagePoint":{"lat":26.62660457224531,"lng":-80.091199432357},"outageRecID":"2026-11-30-0648","outageStartTime":"2026-11-30T09:14:32-05:00","outageWorkStatus":"Repair in Progress","streetsAffected":["MANOR DR"],"verified":true},"type":"Feature"}
 ]}

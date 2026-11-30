@@ -1,7 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.552847,36.561691],"type":"Point"},"properties":{"crewAssigned":false,"id":"386887","nbrOut":1,"planned":false,"timeOff":1795697743000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.552165,36.560724],"type":"Point"},"properties":{"crewAssigned":false,"id":"386889","nbrOut":1,"planned":false,"timeOff":1795697738000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.562756,36.566006],"type":"Point"},"properties":{"crewAssigned":false,"id":"386891","nbrOut":1,"planned":false,"timeOff":1795697745000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.55115,36.559483],"type":"Point"},"properties":{"crewAssigned":false,"id":"386895","nbrOut":1,"planned":false,"timeOff":1795697744000},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-76.693533,36.938996],[-76.689248,36.943167],[-76.688987,36.944438],[-76.689544,36.945601],[-76.690532,36.944926],[-76.692607,36.943411],[-76.693533,36.938996]]],"type":"Polygon"},{"coordinates":[-76.691242,36.942708],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"We are aware of an outage in your area. Crews have been dispatched to make assessments and safely restore power as soon as possible. Thank you for your patience.","crewAssigned":true,"id":"387116","nbrOut":13,"planned":false,"timeOff":1796046843000},"type":"Feature"}
 ]}
