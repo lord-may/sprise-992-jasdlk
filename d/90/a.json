@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-85.158484,36.400247],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T17:58:46.847-06:00","outageName":"32-224","outagePoint":{"lat":36.40024689111701,"lng":-85.15848398423927},"outageRecID":"2026-11-29-0249","outageStartTime":"2026-11-29T17:58:00-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"},
+{"geometry":{"coordinates":[-85.955063,36.360503],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-11-29T18:09:56.657-06:00","outageName":"1-274","outagePoint":{"lat":36.36050305446119,"lng":-85.95506252268376},"outageRecID":"2026-11-29-0250","outageStartTime":"2026-11-29T17:53:00-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
