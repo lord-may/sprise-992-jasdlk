@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.933221,36.8392],"type":"Point"},"properties":{"crewAssigned":false,"id":"387118","nbrOut":1,"planned":false,"timeOff":1796052946000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-76.930571,36.833923],[-76.927355,36.836475],[-76.928038,36.842313],[-76.931344,36.843406],[-76.935665,36.840156],[-76.930571,36.833923]]],"type":"Polygon"},{"coordinates":[-76.930868,36.839049],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"We are aware of an outage in your area. Crews have been dispatched to make assessments and safely restore power as soon as possible. Thank you for your patience.","crewAssigned":true,"id":"387120","nbrOut":9,"planned":false,"timeOff":1796052943000},"type":"Feature"}
 ]}
