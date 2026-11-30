@@ -1,9 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.818723,35.739727],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727382","nbrOut":1,"planned":false,"timeOff":1796068771978},"type":"Feature"},
-{"geometry":{"coordinates":[-85.07229,35.161206],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727390","nbrOut":1,"planned":false,"timeOff":1796071715997},"type":"Feature"},
 {"geometry":{"coordinates":[-84.73385,35.034709],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727396","nbrOut":1,"planned":false,"timeOff":1796075037721},"type":"Feature"},
 {"geometry":{"coordinates":[-84.732718,35.035423],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area due to a vehicle accident. Thank you for your patience.","crewAssigned":true,"id":"1727397","nbrOut":6,"planned":false,"timeOff":1796074841931},"type":"Feature"},
 {"geometry":{"coordinates":[-84.722549,35.028722],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727398","nbrOut":1,"planned":false,"timeOff":1796076035682},"type":"Feature"},
-{"geometry":{"coordinates":[-84.719324,35.127019],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely repair a broke pole and lines down caused by a vehicle accident. Thank you for your patience.","crewAssigned":true,"id":"1727399","nbrOut":1590,"planned":false,"timeOff":1796077446533},"type":"Feature"},
-{"geometry":{"coordinates":[-84.737335,35.141323],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727400","nbrOut":1,"planned":false,"timeOff":1796077533970},"type":"Feature"}
+{"geometry":{"coordinates":[-84.719324,35.127019],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely repair a broke pole and lines down caused by a vehicle accident. Thank you for your patience.","crewAssigned":true,"id":"1727399","nbrOut":1591,"planned":false,"timeOff":1796077446533},"type":"Feature"},
+{"geometry":{"coordinates":[-84.737335,35.141323],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727400","nbrOut":1,"planned":false,"timeOff":1796077533970},"type":"Feature"},
+{"geometry":{"coordinates":[-84.944037,35.344255],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727407","nbrOut":1,"planned":false,"timeOff":1796078639232},"type":"Feature"}
 ]}
