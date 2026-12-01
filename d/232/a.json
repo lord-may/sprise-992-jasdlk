@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[[[-89.3486,33.9492],[-89.3385,33.9492],[-89.3385,33.9592],[-89.3486,33.9592],[-89.3486,33.9492]]],"type":"Polygon"},"properties":{"endDateTime":null,"numberOfOutages":2,"startDateTime":null},"type":"Feature"}
+{"geometry":{"coordinates":[[[-88.8381,34.2938],[-88.8481,34.2938],[-88.8481,34.2838],[-88.8381,34.2838],[-88.8381,34.2938]]],"type":"Polygon"},"properties":{"endDateTime":null,"numberOfOutages":1,"startDateTime":null},"type":"Feature"},
+{"geometry":{"coordinates":[[[-88.9381,34.2971],[-88.9481,34.2971],[-88.9481,34.2871],[-88.9381,34.2871],[-88.9381,34.2971]]],"type":"Polygon"},"properties":{"endDateTime":null,"numberOfOutages":1,"startDateTime":null},"type":"Feature"},
+{"geometry":{"coordinates":[[[-89.3386,33.9592],[-89.3486,33.9592],[-89.3486,33.9492],[-89.3386,33.9492],[-89.3386,33.9592]]],"type":"Polygon"},"properties":{"endDateTime":null,"numberOfOutages":1,"startDateTime":null},"type":"Feature"}
 ]}
