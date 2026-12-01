@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-80.38559,27.429897],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"EQUIPMENT":"Pole","OBJECTID":130401,"OBJECTID_1":null,"STATUS":"Crew Assigned","TIMECREATED_UTC":1796136137000,"TIMERESTORED_EST_UTC":null},"type":"Feature"}
+{"geometry":{"coordinates":[-80.38559,27.429897],"type":"Point"},"properties":{"CAUSE":"Planned Outage","CUSTOMER_COUNT":1,"EQUIPMENT":"Pole","OBJECTID":130403,"OBJECTID_1":null,"STATUS":"Crew Assigned","TIMECREATED_UTC":1796136137000,"TIMERESTORED_EST_UTC":null},"type":"Feature"},
+{"geometry":{"coordinates":[-80.36073,27.415025],"type":"Point"},"properties":{"CAUSE":"No Cause Found","CUSTOMER_COUNT":8,"EQUIPMENT":"Unknown","OBJECTID":130402,"OBJECTID_1":null,"STATUS":"Created","TIMECREATED_UTC":1796143663000,"TIMERESTORED_EST_UTC":null},"type":"Feature"}
 ]}
