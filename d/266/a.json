@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-88.626133,37.085718],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":30,"customersOutNow":30,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:08:12.033-06:00","outageName":"RC-307","outagePoint":{"lat":37.08571765498907,"lng":-88.62613319015807},"outageRecID":"2026-12-01-0002","outageStartTime":"2026-12-01T08:05:19-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"},
+{"geometry":{"coordinates":[-88.625572,37.083555],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-01T08:08:22.96-06:00","outageName":"RC-307","outagePoint":{"lat":37.08355479494519,"lng":-88.6255716889628},"outageRecID":"2026-12-01-0003","outageStartTime":"2026-12-01T08:05:19-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}

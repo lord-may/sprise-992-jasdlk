@@ -1,12 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.752076,37.090179],"type":"Point"},"properties":{"id":"146746","nbrOut":1,"planned":false,"timeOff":1796132837000},"type":"Feature"},
-{"geometry":{"coordinates":[-77.333897,37.143996],"type":"Point"},"properties":{"id":"146747","nbrOut":1,"planned":false,"timeOff":1796133095731},"type":"Feature"},
-{"geometry":{"coordinates":[-77.334561,37.159583],"type":"Point"},"properties":{"id":"146748","nbrOut":1,"planned":false,"timeOff":1796133124207},"type":"Feature"},
-{"geometry":{"coordinates":[-77.33731,37.159103],"type":"Point"},"properties":{"id":"146749","nbrOut":1,"planned":false,"timeOff":1796133195781},"type":"Feature"},
-{"geometry":{"coordinates":[-77.334822,37.159876],"type":"Point"},"properties":{"id":"146750","nbrOut":1,"planned":false,"timeOff":1796133200072},"type":"Feature"},
-{"geometry":{"coordinates":[-77.33316,37.161287],"type":"Point"},"properties":{"id":"146751","nbrOut":1,"planned":false,"timeOff":1796133190415},"type":"Feature"},
-{"geometry":{"coordinates":[-77.326854,37.139778],"type":"Point"},"properties":{"id":"146752","nbrOut":1,"planned":false,"timeOff":1796133208931},"type":"Feature"},
-{"geometry":{"coordinates":[-77.340158,37.155538],"type":"Point"},"properties":{"id":"146753","nbrOut":1,"planned":false,"timeOff":1796133157018},"type":"Feature"},
-{"geometry":{"coordinates":[-77.337229,37.161187],"type":"Point"},"properties":{"id":"146754","nbrOut":1,"planned":false,"timeOff":1796133224390},"type":"Feature"},
-{"geometry":{"coordinates":[-77.352465,37.155867],"type":"Point"},"properties":{"id":"146755","nbrOut":1,"planned":false,"timeOff":1796133232146},"type":"Feature"}
+{"geometry":{"coordinates":[-76.752076,37.090179],"type":"Point"},"properties":{"cause":"NON-OUTAGE REPORTED AS OUTAGE","id":"146746","nbrOut":1,"planned":false,"timeOff":1796132837000},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-77.312643,37.127138],[-77.312373,37.128885],[-77.312373,37.128914],[-77.333232,37.161595],[-77.333385,37.161716],[-77.333744,37.161967],[-77.334292,37.162232],[-77.33519,37.162332],[-77.335612,37.162361],[-77.35251,37.156497],[-77.352905,37.155273],[-77.351944,37.150655],[-77.312643,37.127138]]],"type":"Polygon"},{"coordinates":[-77.333735,37.147598],"type":"Point"}],"type":"GeometryCollection"},"properties":{"id":"146760","nbrOut":333,"planned":false,"timeOff":1796133014000},"type":"Feature"}
 ]}
