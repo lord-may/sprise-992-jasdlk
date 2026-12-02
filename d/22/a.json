@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.275293,34.97339],"type":"Point"},"properties":{"crew_qty":0,"customer_qty":1,"incident_status":"OUTAGE_REPORTED","latitude":34.97339,"longitude":-85.275293},"type":"Feature"},
-{"geometry":{"coordinates":[-85.250339,35.060338],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":39,"incident_status":"REPAIR_IN_PROGRESS","latitude":35.060338,"longitude":-85.250339},"type":"Feature"},
-{"geometry":{"coordinates":[-85.301271,35.089917],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":87,"incident_status":"REPAIR_IN_PROGRESS","latitude":35.089917,"longitude":-85.301271},"type":"Feature"},
-{"geometry":{"coordinates":[-85.09533,35.14369],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"EN_ROUTE","latitude":35.14369,"longitude":-85.09533},"type":"Feature"},
-{"geometry":{"coordinates":[-85.225378,35.248135],"type":"Point"},"properties":{"crew_qty":0,"customer_qty":1,"incident_status":"OUTAGE_REPORTED","latitude":35.248135,"longitude":-85.225378},"type":"Feature"}
+{"geometry":{"coordinates":[-85.273593,34.97809],"type":"Point"},"properties":{"crew_qty":0,"customer_qty":1,"incident_status":"OUTAGE_REPORTED","latitude":34.97809,"longitude":-85.273593},"type":"Feature"},
+{"geometry":{"coordinates":[-85.251439,35.057138],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":23,"incident_status":"REPAIR_IN_PROGRESS","latitude":35.057138,"longitude":-85.251439},"type":"Feature"},
+{"geometry":{"coordinates":[-85.254103,35.060962],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":16,"incident_status":"OUTAGE_REPORTED","latitude":35.060962,"longitude":-85.254103},"type":"Feature"},
+{"geometry":{"coordinates":[-85.09743,35.14109],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"EN_ROUTE","latitude":35.14109,"longitude":-85.09743},"type":"Feature"},
+{"geometry":{"coordinates":[-85.228578,35.250035],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"OUTAGE_REPORTED","latitude":35.250035,"longitude":-85.228578},"type":"Feature"}
 ]}
