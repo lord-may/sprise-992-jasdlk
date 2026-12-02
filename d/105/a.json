@@ -1,9 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-82.39037,36.381327],"type":"Point"},"properties":{"cause":"Auto Accident","estimateTime":1796236756326,"id":"1382212","nbrOut":4,"planned":false,"timeOff":1796228614000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.326365,36.345222],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796238961000,"id":"1382215","nbrOut":33,"planned":false,"timeOff":1796230972000},"type":"Feature"},
 {"geometry":{"coordinates":[-82.391627,36.380929],"type":"Point"},"properties":{"cause":"Auto Accident","estimateTime":1796240446505,"id":"1382218","nbrOut":4,"planned":false,"timeOff":1796232321000},"type":"Feature"},
 {"geometry":{"coordinates":[-82.390963,36.381095],"type":"Point"},"properties":{"cause":"Auto Accident","estimateTime":1796240476219,"id":"1382219","nbrOut":4,"planned":false,"timeOff":1796232321000},"type":"Feature"},
 {"geometry":{"coordinates":[-82.331548,36.35376],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796240505000,"id":"1382221","nbrOut":6,"planned":false,"timeOff":1796232383000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.501554,36.355923],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796241826000,"id":"1382222","nbrOut":1,"planned":false,"timeOff":1796233676000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.426904,36.418361],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796241975000,"id":"1382224","nbrOut":2,"planned":false,"timeOff":1796233850000},"type":"Feature"}
+{"geometry":{"coordinates":[-82.426904,36.418361],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796241975000,"id":"1382224","nbrOut":2,"planned":false,"timeOff":1796233850000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.579151,36.259912],"type":"Point"},"properties":{"cause":"Construction Scheduled > 10","estimateTime":1796243266000,"id":"1382227","nbrOut":3,"planned":false,"timeOff":1796235144000},"type":"Feature"}
 ]}
