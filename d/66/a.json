@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.905608,35.919447],"type":"Point"},"properties":{"comment":"A crew is assigned and will be working to verify report of blinking lights.","crewAssigned":true,"id":"1727653","nbrOut":1,"planned":false,"timeOff":1796325563524},"type":"Feature"},
 {"geometry":{"coordinates":[-85.054117,35.880196],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1727655","nbrOut":1,"planned":false,"timeOff":1796327016738},"type":"Feature"},
-{"geometry":{"coordinates":[-84.909632,35.598856],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727657","nbrOut":1,"planned":false,"timeOff":1796330079526},"type":"Feature"}
+{"geometry":{"coordinates":[-84.909632,35.598856],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727657","nbrOut":1,"planned":false,"timeOff":1796330079526},"type":"Feature"},
+{"geometry":{"coordinates":[-84.905608,35.919447],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely change a transformer. Thank you for your patience.","crewAssigned":true,"id":"1727658","nbrOut":3,"planned":false,"timeOff":1796330366039},"type":"Feature"},
+{"geometry":{"coordinates":[-85.045781,35.279198],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727659","nbrOut":1,"planned":false,"timeOff":1796330913444},"type":"Feature"}
 ]}
