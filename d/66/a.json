@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-84.764869,35.364542],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1727625","nbrOut":2,"planned":false,"timeOff":1796308899519},"type":"Feature"},
 {"geometry":{"coordinates":[-85.060217,35.812608],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727645","nbrOut":1,"planned":false,"timeOff":1796316932201},"type":"Feature"},
-{"geometry":{"coordinates":[-85.1935,36.604272],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727649","nbrOut":1,"planned":false,"timeOff":1796317704974},"type":"Feature"},
-{"geometry":{"coordinates":[-85.010189,35.262028],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1727650","nbrOut":1,"planned":false,"timeOff":1796323290661},"type":"Feature"}
+{"geometry":{"coordinates":[-85.010189,35.262028],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1727650","nbrOut":1,"planned":false,"timeOff":1796323290661},"type":"Feature"},
+{"geometry":{"coordinates":[-84.646156,35.091496],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727651","nbrOut":1,"planned":false,"timeOff":1796324424430},"type":"Feature"},
+{"geometry":{"coordinates":[-85.007683,35.263891],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727652","nbrOut":1,"planned":false,"timeOff":1796325433534},"type":"Feature"},
+{"geometry":{"coordinates":[-84.905608,35.919447],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727653","nbrOut":1,"planned":false,"timeOff":1796325563524},"type":"Feature"}
 ]}
