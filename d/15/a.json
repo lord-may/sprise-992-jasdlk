@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-82.41279,29.1292],"type":"Point"},"properties":{"cause":{"EN-US":"Planned Outage Upgrade","orig":"CODE-25"},"cluster":false,"comments":null,"crew_icon":true,"crew_status":{"EN-US":"On-Site","orig":"Arrived"},"cust_a":{"val":1},"etr":"2026-12-03T14:30:00Z","etr_confidence":null,"inc_id":"1097531-1","n_out":1,"start_time":"2026-12-03T12:22:35Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-81.92123,28.53346],[-81.91452,28.53818],[-81.91413,28.53896],[-81.91433,28.53923],[-81.91659,28.53975],[-81.92051,28.5402],[-81.92133,28.5393],[-81.92162,28.53735],[-81.92123,28.53346]]],"type":"Polygon"},{"coordinates":[-81.91872,28.53757],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Under Investigation","orig":"CODE-00"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"orig":"Pending"},"cust_a":{"val":16},"etr":"2026-12-03T14:00:00Z","etr_confidence":null,"inc_id":"1097530-1","n_out":1,"start_time":"2026-12-03T12:22:35Z","title":"Area Outage"},"type":"Feature"}
 ]}
