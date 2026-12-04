@@ -2,5 +2,7 @@
 {"geometry":{"coordinates":[-90.909399,31.580233],"type":"Point"},"properties":{"cause":"WEATHER-LIGHTNING","crewAssigned":true,"estimateTime":1796414400000,"id":"694881","nbrOut":1,"planned":false,"timeOff":1796403220106},"type":"Feature"},
 {"geometry":{"coordinates":[-91.136044,31.921792],"type":"Point"},"properties":{"cause":"TREE-DEAD","crewAssigned":true,"estimateTime":1796419800000,"id":"694895","nbrOut":21,"planned":false,"timeOff":1796406593744},"type":"Feature"},
 {"geometry":{"coordinates":[-91.074707,31.506546],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796419800000,"id":"694896","nbrOut":11,"planned":false,"timeOff":1796407557500},"type":"Feature"},
-{"geometry":{"coordinates":[-90.621192,31.665913],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796420700000,"id":"694897","nbrOut":1,"planned":false,"timeOff":1796409826559},"type":"Feature"}
+{"geometry":{"coordinates":[-90.621192,31.665913],"type":"Point"},"properties":{"cause":"TREE-DEAD","crewAssigned":true,"estimateTime":1796420700000,"id":"694897","nbrOut":1,"planned":false,"timeOff":1796409826559},"type":"Feature"},
+{"geometry":{"coordinates":[-91.003551,31.254937],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796422500000,"id":"694901","nbrOut":20,"planned":false,"timeOff":1796411363755},"type":"Feature"},
+{"geometry":{"coordinates":[-90.655418,31.672909],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796422500000,"id":"694902","nbrOut":26,"planned":false,"timeOff":1796411407635},"type":"Feature"}
 ]}
