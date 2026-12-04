@@ -1,9 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.06955,35.915918],"type":"Point"},"properties":{"comment":"A crew is assigned and working to investigate a possible voltage issue. Thank you for your patience.","crewAssigned":true,"id":"1727794","nbrOut":1,"planned":false,"timeOff":1796418175715},"type":"Feature"},
+{"geometry":{"coordinates":[-85.06955,35.915918],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727794","nbrOut":1,"planned":false,"timeOff":1796418175715},"type":"Feature"},
 {"geometry":{"coordinates":[-84.982279,36.570623],"type":"Point"},"properties":{"comment":"A crew is assigned and working to investigate the report of a possible tree on a line. No power outages are associated with this report. Thank you for your patience.","crewAssigned":true,"id":"1727795","nbrOut":1,"planned":false,"timeOff":1796418177917},"type":"Feature"},
 {"geometry":{"coordinates":[-84.529986,35.75363],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1727798","nbrOut":6,"planned":false,"timeOff":1796418636361},"type":"Feature"},
-{"geometry":{"coordinates":[-85.088388,35.939123],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727799","nbrOut":1,"planned":false,"timeOff":1796419254391},"type":"Feature"},
-{"geometry":{"coordinates":[-85.189538,35.924488],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727800","nbrOut":1,"planned":false,"timeOff":1796419285576},"type":"Feature"},
-{"geometry":{"coordinates":[-85.099329,35.935123],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727801","nbrOut":1,"planned":false,"timeOff":1796419325250},"type":"Feature"},
-{"geometry":{"coordinates":[-85.088199,35.940003],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727802","nbrOut":1,"planned":false,"timeOff":1796419330847},"type":"Feature"}
+{"geometry":{"coordinates":[-85.113792,35.941741],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area due to a possible vehicle accident. Thank you for your patience.","crewAssigned":true,"id":"1727826","nbrOut":200,"planned":false,"timeOff":1796419254391},"type":"Feature"}
 ]}
