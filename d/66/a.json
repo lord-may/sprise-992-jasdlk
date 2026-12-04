@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.028246,35.955144],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727793","nbrOut":1,"planned":false,"timeOff":1796415915196},"type":"Feature"}
+{"geometry":{"coordinates":[-85.028246,35.955144],"type":"Point"},"properties":{"crewAssigned":true,"id":"1727793","nbrOut":1,"planned":false,"timeOff":1796415915196},"type":"Feature"},
+{"geometry":{"coordinates":[-85.06955,35.915918],"type":"Point"},"properties":{"crewAssigned":false,"id":"1727794","nbrOut":1,"planned":false,"timeOff":1796418175715},"type":"Feature"},
+{"geometry":{"coordinates":[-84.982279,36.570623],"type":"Point"},"properties":{"comment":"A crew is assigned and working to investigate the report of a possible tree on a line. No power outages are associated with this report. Thank you for your patience.","crewAssigned":true,"id":"1727795","nbrOut":1,"planned":false,"timeOff":1796418177917},"type":"Feature"}
 ]}
