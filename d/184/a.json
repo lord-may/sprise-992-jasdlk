@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.129724,30.5347],"type":"Point"},"properties":{"cause":"Limb on Line - With Outage","customers":2,"etr":1796406883000,"off":1796396933000,"outagetype":"Small","region":2,"status":"Crew Assigned","ticket":null},"type":"Feature"}
+{"geometry":{"coordinates":[-84.129724,30.5347],"type":"Point"},"properties":{"cause":"Limb on Line - With Outage","customers":2,"etr":1796406883000,"off":1796396933000,"outagetype":"Small","region":2,"status":"Crew Assigned","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.164121,30.416012],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1796413170000,"off":1796405970000,"outagetype":"Small","region":6,"status":"Reported","ticket":null},"type":"Feature"}
 ]}
