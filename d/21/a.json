@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-89.955,35.09139],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547459,"OUT_CAUSE":" ","STATUS":"Trouble Shooter is determining repairs required","TIME_STAMP":"12/05/2026 04:40:26 AM"},"type":"Feature"},
-{"geometry":{"coordinates":[-89.83567,35.0118],"type":"Point"},"properties":{"CUR_CUST_AFF":2404,"EST_REPAIR_TIME":"","IMPACT":"A Few Neighborhoods","OUTAGE_NO":1547464,"OUT_CAUSE":" ","STATUS":"The extent of the outage has been determined","TIME_STAMP":"12/05/2026 05:47:34 AM"},"type":"Feature"}
+{"geometry":{"coordinates":[-89.83567,35.0118],"type":"Point"},"properties":{"CUR_CUST_AFF":2404,"EST_REPAIR_TIME":"12/05/2026 09:10:00 AM","IMPACT":"A Few Neighborhoods","OUTAGE_NO":1547464,"OUT_CAUSE":" ","STATUS":"Trouble Shooter is working on the problem","TIME_STAMP":"12/05/2026 05:47:34 AM"},"type":"Feature"},
+{"geometry":{"coordinates":[-89.84257,35.02654],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547466,"OUT_CAUSE":" ","STATUS":"The extent of the outage has been determined","TIME_STAMP":"12/05/2026 06:02:13 AM"},"type":"Feature"},
+{"geometry":{"coordinates":[-89.95574,35.24919],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547467,"OUT_CAUSE":" ","STATUS":"The extent of the outage has been determined","TIME_STAMP":"12/05/2026 06:06:12 AM"},"type":"Feature"}
 ]}
