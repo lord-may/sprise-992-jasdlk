@@ -1,10 +1,9 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-91.339351,31.599562],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796486400000,"id":"694943","nbrOut":2,"planned":false,"timeOff":1796447848581},"type":"Feature"},
 {"geometry":{"coordinates":[-91.074455,31.57382],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796485500000,"id":"694949","nbrOut":42,"planned":false,"timeOff":1796452578220},"type":"Feature"},
-{"geometry":{"coordinates":[-91.07388,31.456926],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796488200000,"id":"694954","nbrOut":1,"planned":false,"timeOff":1796470108754},"type":"Feature"},
+{"geometry":{"coordinates":[-91.07388,31.456926],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796488200000,"id":"694954","nbrOut":1,"planned":false,"timeOff":1796470108754},"type":"Feature"},
 {"geometry":{"coordinates":[-91.274564,31.461225],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796488200000,"id":"694957","nbrOut":20,"planned":false,"timeOff":1796477064877},"type":"Feature"},
 {"geometry":{"coordinates":[-90.551546,31.756594],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796490900000,"id":"694961","nbrOut":1,"planned":false,"timeOff":1796480066112},"type":"Feature"},
-{"geometry":{"coordinates":[-91.467405,31.151308],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796491800000,"id":"694964","nbrOut":19,"planned":false,"timeOff":1796480612683},"type":"Feature"},
-{"geometry":{"coordinates":[-90.761204,31.805115],"type":"Point"},"properties":{"cause":"TREE-DEAD","crewAssigned":true,"estimateTime":1796492700000,"id":"694966","nbrOut":6,"planned":false,"timeOff":1796481297114},"type":"Feature"},
-{"geometry":{"coordinates":[-91.312895,31.111823],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796493600000,"id":"694970","nbrOut":52,"planned":false,"timeOff":1796482720022},"type":"Feature"}
+{"geometry":{"coordinates":[-91.467405,31.151308],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796491800000,"id":"694964","nbrOut":19,"planned":false,"timeOff":1796480612683},"type":"Feature"},
+{"geometry":{"coordinates":[-90.761204,31.805115],"type":"Point"},"properties":{"cause":"TREE-DEAD","crewAssigned":true,"estimateTime":1796492700000,"id":"694966","nbrOut":6,"planned":false,"timeOff":1796481297114},"type":"Feature"}
 ]}
