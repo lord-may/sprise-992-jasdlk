@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-89.8958,35.14081],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547531,"OUT_CAUSE":" ","STATUS":"The extent of the outage has been determined","TIME_STAMP":"12/06/2026 01:49:19 AM"},"type":"Feature"}
+{"geometry":{"coordinates":[-89.8958,35.14081],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547531,"OUT_CAUSE":" ","STATUS":"Customer Svc is working this single customer outage","TIME_STAMP":"12/06/2026 01:49:19 AM"},"type":"Feature"},
+{"geometry":{"coordinates":[-89.92384,35.16253],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547532,"OUT_CAUSE":" ","STATUS":"The extent of the outage has been determined","TIME_STAMP":"12/06/2026 01:59:57 AM"},"type":"Feature"},
+{"geometry":{"coordinates":[-89.79313,35.12181],"type":"Point"},"properties":{"CUR_CUST_AFF":6,"EST_REPAIR_TIME":"","IMPACT":"One Block","OUTAGE_NO":1547533,"OUT_CAUSE":" ","STATUS":"Trouble Shooter is determining repairs required","TIME_STAMP":"12/06/2026 02:02:16 AM"},"type":"Feature"}
 ]}
