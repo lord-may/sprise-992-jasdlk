@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-81.411,28.29485],"type":"Point"},"properties":{"additionalProperties":[{"property":"polygon","value":true}],"cause":"","etrTime":1796666782000,"id":2266197,"identifier":"3231380021182","lastUpdatedTime":1796661398000,"latitude":28.29485,"longitude":-81.411,"numPeople":401,"startTime":1796661297000,"status":"ASSIGNED","title":"Outage","zip":"34741"},"type":"Feature"},
+{"geometry":{"coordinates":[-81.44075,28.25662],"type":"Point"},"properties":{"additionalProperties":[{"property":"polygon","value":false}],"cause":"","etrTime":1796666784000,"id":2266198,"identifier":"3231390030343","lastUpdatedTime":1796661398000,"latitude":28.25662,"longitude":-81.44075,"numPeople":1,"startTime":1796661297000,"status":"ASSIGNED","title":"Outage","zip":"34746"},"type":"Feature"},
+{"geometry":{"coordinates":[-81.41474,28.29491],"type":"Point"},"properties":{"additionalProperties":[{"property":"polygon","value":false}],"cause":"","etrTime":1796666812000,"id":2266199,"identifier":"3231400807854","lastUpdatedTime":1796661457000,"latitude":28.29491,"longitude":-81.41474,"numPeople":1,"startTime":1796661297000,"status":"ASSIGNED","title":"Outage","zip":"34741"},"type":"Feature"}
 ]}
