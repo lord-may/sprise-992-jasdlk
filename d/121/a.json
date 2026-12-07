@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-82.231646,34.94785],"type":"Point"},"properties":{"CaseNumber":"20261207-C000002","ElementName":"MTR-169090","EstimatedRestoreTime":"2026-12-07 11:38:40.5202623 -05:00","MeterKey":"169090","OBJECTID":279402,"OmsID":"20261207-T000003","OutageTime":1796636259000,"Status":"Reported","TimeClosed":null},"type":"Feature"},
+{"geometry":{"coordinates":[-82.303031,34.994524],"type":"Point"},"properties":{"CaseNumber":"20261207-C000003","ElementName":"MTR-ECU4140","EstimatedRestoreTime":"2026-12-07 11:39:26.3096677 -05:00","MeterKey":"ECU4140","OBJECTID":279403,"OmsID":"Predicted_ECU4140","OutageTime":1796636366000,"Status":"Reported","TimeClosed":null},"type":"Feature"}
 ]}
