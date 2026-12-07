@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-81.76067,30.44782],[-81.76043,30.44815],[-81.70829,30.5513],[-81.70851,30.55145],[-81.76311,30.51832],[-81.76586,30.46253],[-81.76492,30.45013],[-81.76115,30.4479],[-81.76067,30.44782]]],"type":"Polygon"},{"coordinates":[-81.74565,30.50303],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Pending","es-US":"Pendiente","orig":"UNKNOWN"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"A troubleshooter is en route to evaluate the outage.","ES-ES":"A troubleshooter is en route to evaluate the outage.","es-US":"Un especialista en diagnóstico va en camino a evaluar el corte del servicio.","orig":"EN ROUTE"},"cust_a":{"val":223},"etr":"2026-12-07T19:27:41Z","etr_confidence":null,"inc_id":"2006889233","n_out":1,"start_time":"2026-12-07T17:49:13Z","title":"Area Outage"},"type":"Feature"}
 ]}
