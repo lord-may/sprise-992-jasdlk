@@ -1,5 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.453683,36.267647],"type":"Point"},"properties":{"cause":"Squirrels","estimateTime":1796659482000,"id":"1382382","nbrOut":27,"planned":false,"timeOff":1796651585000},"type":"Feature"},
 {"geometry":{"coordinates":[-82.563736,36.192837],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796660142000,"id":"1382384","nbrOut":2,"planned":true,"timeOff":1796651993000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.341789,36.367375],"type":"Point"},"properties":{"cause":"Tree Trimming ","estimateTime":1796660202000,"id":"1382385","nbrOut":3,"planned":false,"timeOff":1796652281000},"type":"Feature"}
+{"geometry":{"coordinates":[-82.341789,36.367375],"type":"Point"},"properties":{"cause":"Tree Trimming ","estimateTime":1796660202000,"id":"1382385","nbrOut":3,"planned":false,"timeOff":1796652281000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.47226,36.401148],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796661282122,"id":"1382386","nbrOut":9,"planned":false,"timeOff":1796653377000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.412828,36.31453],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796661630209,"id":"1382387","nbrOut":28,"planned":false,"timeOff":1796653720000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.499353,36.48353],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796661642101,"id":"1382390","nbrOut":2,"planned":false,"timeOff":1796653502000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.514301,36.283609],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796661827383,"id":"1382391","nbrOut":2,"planned":false,"timeOff":1796653831000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.498419,36.483798],"type":"Point"},"properties":{"cause":"Meter Testing","estimateTime":1796661972000,"id":"1382393","nbrOut":1,"planned":false,"timeOff":1796653817000},"type":"Feature"}
 ]}
