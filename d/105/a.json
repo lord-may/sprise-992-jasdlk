@@ -1,9 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.563736,36.192837],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796660142000,"id":"1382384","nbrOut":2,"planned":true,"timeOff":1796651993000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.341789,36.367375],"type":"Point"},"properties":{"cause":"Tree Trimming ","estimateTime":1796660202000,"id":"1382385","nbrOut":3,"planned":false,"timeOff":1796652281000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.412828,36.31453],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796661630209,"id":"1382387","nbrOut":28,"planned":false,"timeOff":1796653720000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.499353,36.48353],"type":"Point"},"properties":{"cause":"AMI Work ","estimateTime":1796661642101,"id":"1382390","nbrOut":2,"planned":false,"timeOff":1796653502000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.514301,36.283609],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796661827383,"id":"1382391","nbrOut":2,"planned":false,"timeOff":1796653831000},"type":"Feature"},
 {"geometry":{"coordinates":[-82.498886,36.482418],"type":"Point"},"properties":{"cause":"AMI Work ","estimateTime":1796662992000,"id":"1382399","nbrOut":6,"planned":false,"timeOff":1796653817000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.497512,36.484888],"type":"Point"},"properties":{"cause":"AMI Work ","estimateTime":1796663712000,"id":"1382400","nbrOut":1,"planned":false,"timeOff":1796655582000},"type":"Feature"}
+{"geometry":{"coordinates":[-82.534046,36.461975],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796664342000,"id":"1382402","nbrOut":1,"planned":false,"timeOff":1796656211000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.495491,36.494053],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796664792233,"id":"1382403","nbrOut":1,"planned":false,"timeOff":1796656665000},"type":"Feature"}
 ]}
