@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-86.288364,33.301557],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":11,"customersOutNow":11,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-08T11:11:50.203-06:00","outageName":"SBS_0920","outagePoint":{"lat":33.301557444898556,"lng":-86.28836359112745},"outageRecID":"2026-12-08-0142","outageStartTime":"2026-12-08T11:04:45-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"},
+{"geometry":{"coordinates":[-86.035525,33.54214],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-08T11:12:22.317-06:00","outageName":"SBS_1140","outagePoint":{"lat":33.54213980501909,"lng":-86.03552481214766},"outageRecID":"2026-12-08-0143","outageStartTime":"2026-12-08T11:09:09-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
