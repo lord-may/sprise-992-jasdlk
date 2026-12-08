@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-89.79933,35.20116],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547905,"OUT_CAUSE":" ","STATUS":"Waiting for an available crew to perform repairs","TIME_STAMP":"12/07/2026 10:09:02 PM"},"type":"Feature"},
-{"geometry":{"coordinates":[-89.84381,35.04161],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"12/08/2026 04:30:00 AM","IMPACT":"Single Customer","OUTAGE_NO":1547907,"OUT_CAUSE":" ","STATUS":"A crew is currently working on the problem","TIME_STAMP":"12/08/2026 02:45:32 AM"},"type":"Feature"}
+{"geometry":{"coordinates":[-89.84381,35.04161],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"12/08/2026 04:30:00 AM","IMPACT":"Single Customer","OUTAGE_NO":1547907,"OUT_CAUSE":" ","STATUS":"A crew is currently working on the problem","TIME_STAMP":"12/08/2026 02:45:32 AM"},"type":"Feature"},
+{"geometry":{"coordinates":[-90.00688,35.10987],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1547908,"OUT_CAUSE":" ","STATUS":"Waiting to be analyzed","TIME_STAMP":"12/08/2026 03:27:07 AM"},"type":"Feature"}
 ]}
