@@ -1,7 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-86.475854,36.296866],[-86.474237,36.299393],[-86.47394,36.299871],[-86.473276,36.301015],[-86.473788,36.301457],[-86.47527,36.30074],[-86.47668,36.29982],[-86.475854,36.296866]]],"type":"Polygon"},{"coordinates":[-86.475153,36.299509],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"id":"870619","nbrOut":11,"planned":false,"timeOff":1796821305204},"type":"Feature"},
 {"geometry":{"coordinates":[-86.75364,35.971336],"type":"Point"},"properties":{"crewAssigned":false,"id":"870620","nbrOut":1,"planned":false,"timeOff":1796823638556},"type":"Feature"},
 {"geometry":{"coordinates":[-86.823071,35.954344],"type":"Point"},"properties":{"crewAssigned":true,"id":"870621","nbrOut":1,"planned":true,"timeOff":1796823859000},"type":"Feature"},
 {"geometry":{"coordinates":[-86.813315,35.962524],"type":"Point"},"properties":{"crewAssigned":false,"id":"870623","nbrOut":1,"planned":false,"timeOff":1796824189997},"type":"Feature"},
-{"geometry":{"coordinates":[-86.553028,36.253131],"type":"Point"},"properties":{"crewAssigned":true,"id":"870624","nbrOut":1,"planned":false,"timeOff":1796824400837},"type":"Feature"}
+{"geometry":{"coordinates":[-86.553028,36.253131],"type":"Point"},"properties":{"crewAssigned":true,"id":"870624","nbrOut":1,"planned":false,"timeOff":1796824400837},"type":"Feature"},
+{"geometry":{"coordinates":[-86.310995,36.209676],"type":"Point"},"properties":{"crewAssigned":true,"id":"870625","nbrOut":1,"planned":false,"timeOff":1796824825205},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-86.374461,35.850559],[-86.373832,35.850654],[-86.374524,35.850647],[-86.374461,35.850559]]],"type":"Polygon"},{"coordinates":[-86.374272,35.850618],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"estimateTime":1796828400000,"id":"870627","nbrOut":4,"planned":true,"timeOff":1796824729000},"type":"Feature"},
+{"geometry":{"coordinates":[-86.376725,35.842739],"type":"Point"},"properties":{"crewAssigned":false,"id":"870630","nbrOut":1,"planned":false,"timeOff":1796825241000},"type":"Feature"}
 ]}
