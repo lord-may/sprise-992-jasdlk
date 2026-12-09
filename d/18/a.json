@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.373011,27.975558],"type":"Point"},"properties":{"_source":{"customerCount":3,"estimatedTimeOfRestoration":"2026-12-09T21:00:00","incidentId":"A202634306035","polygonCenter":[-82.37301074955795,27.975557947453545],"reason":"Under investigation","status":"We're working onsite","updateTime":"2026-12-09T17:05:09"}},"type":"Feature"}
+{"geometry":{"coordinates":[-82.373011,27.975558],"type":"Point"},"properties":{"_source":{"customerCount":3,"estimatedTimeOfRestoration":"2026-12-09T21:00:00","incidentId":"A202634306035","polygonCenter":[-82.37301074955795,27.975557947453545],"reason":"Under investigation","status":"We're working onsite","updateTime":"2026-12-09T17:20:12"}},"type":"Feature"},
+{"geometry":{"coordinates":[-82.491639,27.916553],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2026-12-09T21:10:00","incidentId":"A202634306074","polygonCenter":[-82.49163940943694,27.916552622839298],"reason":"Pending Investigation","status":"We're aware of the outage","updateTime":"2026-12-09T17:20:12"}},"type":"Feature"}
 ]}
