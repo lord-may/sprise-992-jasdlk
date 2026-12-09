@@ -1,8 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-85.271464,36.146926],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1728438","nbrOut":8,"planned":false,"timeOff":1796825409657},"type":"Feature"},
 {"geometry":{"coordinates":[-84.935387,35.572936],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1728446","nbrOut":1,"planned":false,"timeOff":1796826387330},"type":"Feature"},
-{"geometry":{"coordinates":[-84.889285,36.021252],"type":"Point"},"properties":{"crewAssigned":false,"id":"1728458","nbrOut":1,"planned":false,"timeOff":1796832150204},"type":"Feature"},
-{"geometry":{"coordinates":[-84.890183,36.020613],"type":"Point"},"properties":{"crewAssigned":false,"id":"1728459","nbrOut":1,"planned":false,"timeOff":1796832207923},"type":"Feature"},
-{"geometry":{"coordinates":[-84.889519,36.020932],"type":"Point"},"properties":{"crewAssigned":false,"id":"1728460","nbrOut":1,"planned":false,"timeOff":1796832217762},"type":"Feature"},
-{"geometry":{"coordinates":[-84.888944,36.022778],"type":"Point"},"properties":{"crewAssigned":false,"id":"1728461","nbrOut":1,"planned":false,"timeOff":1796832412277},"type":"Feature"}
+{"geometry":{"coordinates":[-84.887569,36.022182],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1728458","nbrOut":14,"planned":false,"timeOff":1796832150204},"type":"Feature"},
+{"geometry":{"coordinates":[-84.885288,36.402681],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1728466","nbrOut":14,"planned":false,"timeOff":1796832791025},"type":"Feature"}
 ]}
