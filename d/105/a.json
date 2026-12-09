@@ -1,8 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-82.453117,36.300675],"type":"Point"},"properties":{"cause":"Cut Loose Planned ","id":"1382378","nbrOut":1,"planned":false,"timeOff":1796649597000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.399892,36.378513],"type":"Point"},"properties":{"cause":"Cut Loose Planned ","id":"1382525","nbrOut":1,"planned":false,"timeOff":1796825621000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.630193,36.197926],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796848276000,"id":"1382534","nbrOut":1,"planned":false,"timeOff":1796836551000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.367031,36.289358],"type":"Point"},"properties":{"cause":"Tree Trimming ","estimateTime":1796848520000,"id":"1382537","nbrOut":16,"planned":false,"timeOff":1796840457000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.56158,36.374188],"type":"Point"},"properties":{"cause":"Tree Trimming ","estimateTime":1796849746000,"id":"1382538","nbrOut":1,"planned":false,"timeOff":1796841609000},"type":"Feature"},
-{"geometry":{"coordinates":[-82.386085,36.314176],"type":"Point"},"properties":{"cause":"Outage Reported","estimateTime":1796851006549,"id":"1382541","nbrOut":1,"planned":false,"timeOff":1796842770000},"type":"Feature"}
+{"geometry":{"coordinates":[-82.630193,36.197926],"type":"Point"},"properties":{"cause":"Construction Scheduled < 10","estimateTime":1796851876000,"id":"1382534","nbrOut":1,"planned":false,"timeOff":1796836551000},"type":"Feature"},
+{"geometry":{"coordinates":[-82.367031,36.289358],"type":"Point"},"properties":{"cause":"Tree Trimming ","estimateTime":1796848520000,"id":"1382537","nbrOut":16,"planned":false,"timeOff":1796840457000},"type":"Feature"}
 ]}
