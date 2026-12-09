@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.589841,32.687342],"type":"Point"},"properties":{"id":"193043","nbrOut":2,"planned":false,"timeOff":1796827901000},"type":"Feature"},
-{"geometry":{"coordinates":[-83.107854,33.213651],"type":"Point"},"properties":{"comment":"Crews are in route to determine the cause of the outage.","id":"193045","nbrOut":2,"planned":false,"timeOff":1796832013000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-82.647207,32.873408],[-82.64736,32.873702],[-82.649588,32.87497],[-82.650396,32.874374],[-82.647207,32.873408]]],"type":"Polygon"},{"coordinates":[-82.648914,32.874215],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Washington EMC has a planned maintenance outage which will affect your electric service. Crews will work to restore power as quickly and as safely as possible. Thank you for your patience while we improve your electric service.","id":"193047","nbrOut":5,"planned":true,"timeOff":1796833538000},"type":"Feature"}
 ]}
