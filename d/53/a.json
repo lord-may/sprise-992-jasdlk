@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-86.125053,37.600951],"type":"Point"},"properties":{"comment":"Our systems indicate a possible power outage affecting your account, but we are awaiting your confirmation before dispatching field personnel. If you are without power, please confirm the outage by calling us at (270) 765-6153 or by texting OUT to 855-938-3651 from a phone associated with your account.","id":"469349","nbrOut":1,"planned":false,"timeOff":1796891859000},"type":"Feature"},
-{"geometry":{"coordinates":[-85.689873,37.605677],"type":"Point"},"properties":{"comment":"Pole change","estimateTime":1796917500000,"id":"469353","nbrOut":1,"planned":false,"timeOff":1796909764000},"type":"Feature"}
+{"geometry":{"coordinates":[-85.689873,37.605677],"type":"Point"},"properties":{"comment":"Pole change","estimateTime":1796917500000,"id":"469353","nbrOut":1,"planned":false,"timeOff":1796909764000},"type":"Feature"},
+{"geometry":{"coordinates":[-85.865547,37.743819],"type":"Point"},"properties":{"estimateTime":1796921100000,"id":"469357","nbrOut":1,"planned":false,"timeOff":1796913760000},"type":"Feature"},
+{"geometry":{"coordinates":[-85.736909,37.682377],"type":"Point"},"properties":{"estimateTime":1796921100000,"id":"469358","nbrOut":1,"planned":false,"timeOff":1796913847000},"type":"Feature"}
 ]}
