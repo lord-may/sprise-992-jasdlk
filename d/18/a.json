@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.25726,27.76632],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2026-12-10T05:40:00","incidentId":"A202634400537","polygonCenter":[-82.25726000088542,27.766319996860922],"reason":"Damage to Tampa Electric equipment","status":"Assembling additional crews","updateTime":"2026-12-10T02:50:10"}},"type":"Feature"}
+{"geometry":{"coordinates":[-82.24786,28.05929],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2026-12-10T07:10:00","incidentId":"A202634401342","polygonCenter":[-82.24786000089298,28.059289996693998],"reason":"Pending Investigation","status":"We're aware of the outage","updateTime":"2026-12-10T03:05:09"}},"type":"Feature"},
+{"geometry":{"coordinates":[-82.25726,27.76632],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2026-12-10T05:40:00","incidentId":"A202634400537","polygonCenter":[-82.25726000088542,27.766319996860922],"reason":"Damage to Tampa Electric equipment","status":"We're working onsite","updateTime":"2026-12-10T03:05:09"}},"type":"Feature"}
 ]}
