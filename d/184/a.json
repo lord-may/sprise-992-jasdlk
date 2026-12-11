@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-84.19129,30.534429],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797010317000,"off":1797003117000,"outagetype":"Small","region":2,"status":"Reported","ticket":null},"type":"Feature"},
 {"geometry":{"coordinates":[-84.19649,30.527441],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797010334000,"off":1797003134000,"outagetype":"Small","region":2,"status":"Reported","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.28222,30.482471],"type":"Point"},"properties":{"cause":"Unknown","customers":9,"etr":1797011250000,"off":1797003751000,"outagetype":"Medium","region":2,"status":"Crew Assigned","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.374095,30.454382],"type":"Point"},"properties":{"cause":"Unknown","customers":7,"etr":1797013135000,"off":1797005935000,"outagetype":"Medium","region":4,"status":"Reported","ticket":null},"type":"Feature"}
+{"geometry":{"coordinates":[-84.28222,30.482471],"type":"Point"},"properties":{"cause":"Transformer Failed","customers":9,"etr":1797011250000,"off":1797003751000,"outagetype":"Medium","region":2,"status":"Crew Assigned","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.374095,30.454382],"type":"Point"},"properties":{"cause":"Unknown","customers":7,"etr":1797014417000,"off":1797005935000,"outagetype":"Medium","region":4,"status":"Crew Assigned","ticket":null},"type":"Feature"}
 ]}
