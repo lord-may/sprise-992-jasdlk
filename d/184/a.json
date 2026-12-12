@@ -1,6 +1,8 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.251616,30.308015],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797063548000,"off":1797056348000,"outagetype":"Small","region":5,"status":"Reported","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.256522,30.308726],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797063548000,"off":1797056348000,"outagetype":"Small","region":5,"status":"Reported","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.251943,30.308032],"type":"Point"},"properties":{"cause":"Unknown","customers":11,"etr":1797064356000,"off":1797056348000,"outagetype":"Medium","region":5,"status":"Crew Assigned","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.256033,30.309658],"type":"Point"},"properties":{"cause":"Unknown","customers":11,"etr":1797063548000,"off":1797056348000,"outagetype":"Medium","region":5,"status":"Reported","ticket":null},"type":"Feature"},
 {"geometry":{"coordinates":[-84.250652,30.30783],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797063561000,"off":1797056361000,"outagetype":"Small","region":5,"status":"Reported","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.253985,30.307525],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797063612000,"off":1797056412000,"outagetype":"Small","region":5,"status":"Reported","ticket":null},"type":"Feature"}
+{"geometry":{"coordinates":[-84.25316,30.308257],"type":"Point"},"properties":{"cause":"Unknown","customers":19,"etr":1797063612000,"off":1797056412000,"outagetype":"Medium","region":5,"status":"Reported","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.235561,30.298493],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797063979000,"off":1797056779000,"outagetype":"Small","region":5,"status":"Reported","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.248896,30.303754],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797064086000,"off":1797056886000,"outagetype":"Small","region":5,"status":"Reported","ticket":null},"type":"Feature"}
 ]}
