@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.278,29.61614],"type":"Point"},"properties":{"etrTime":1797101393000,"id":2268545,"identifier":"6b1d7b31119eec29b5786ac6","lastUpdatedTime":1797094804000,"latitude":29.61614,"longitude":-82.278,"numPeople":1,"startTime":1797094193000,"status":"Dispatched","title":"Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-82.28071,29.61589],"type":"Point"},"properties":{"etrTime":1797101393000,"id":2268545,"identifier":"6b1d7b31119eec29b5786ac6","lastUpdatedTime":1797098405000,"latitude":29.61589,"longitude":-82.28071,"numPeople":3,"startTime":1797094193000,"status":"Working","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-82.42769,29.60272],"type":"Point"},"properties":{"etrTime":1797105443000,"id":2268551,"identifier":"6b1d8b03119eec29b5786b2b","lastUpdatedTime":1797098405000,"latitude":29.60272,"longitude":-82.42769,"numPeople":6,"startTime":1797098243000,"status":"Unassigned","title":"Outage"},"type":"Feature"}
 ]}
