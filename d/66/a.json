@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-85.03112,35.214543],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1728821","nbrOut":2,"planned":false,"timeOff":1797183654898},"type":"Feature"},
-{"geometry":{"coordinates":[-84.864528,35.697783],"type":"Point"},"properties":{"crewAssigned":false,"id":"1728822","nbrOut":1,"planned":false,"timeOff":1797184299738},"type":"Feature"}
+{"geometry":{"coordinates":[-84.864528,35.697783],"type":"Point"},"properties":{"crewAssigned":true,"id":"1728822","nbrOut":1,"planned":false,"timeOff":1797184299738},"type":"Feature"},
+{"geometry":{"coordinates":[-85.212912,35.917846],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1728837","nbrOut":231,"planned":false,"timeOff":1797184522073},"type":"Feature"}
 ]}
