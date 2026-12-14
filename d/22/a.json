@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.359602,34.974817],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"EN_ROUTE","latitude":34.974817,"longitude":-85.359602},"type":"Feature"},
-{"geometry":{"coordinates":[-85.255219,35.001909],"type":"Point"},"properties":{"crew_qty":0,"customer_qty":6,"incident_status":"OUTAGE_REPORTED","latitude":35.001909,"longitude":-85.255219},"type":"Feature"},
-{"geometry":{"coordinates":[-85.336339,35.128534],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"REPAIR_IN_PROGRESS","latitude":35.128534,"longitude":-85.336339},"type":"Feature"},
-{"geometry":{"coordinates":[-85.23129,35.231068],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"EN_ROUTE","latitude":35.231068,"longitude":-85.23129},"type":"Feature"},
-{"geometry":{"coordinates":[-85.226595,35.231612],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":11,"incident_status":"EN_ROUTE","latitude":35.231612,"longitude":-85.226595},"type":"Feature"}
+{"geometry":{"coordinates":[-85.358402,34.971617],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"EN_ROUTE","latitude":34.971617,"longitude":-85.358402},"type":"Feature"},
+{"geometry":{"coordinates":[-85.319879,34.985649],"type":"Point"},"properties":{"crew_qty":0,"customer_qty":1,"incident_status":"OUTAGE_REPORTED","latitude":34.985649,"longitude":-85.319879},"type":"Feature"},
+{"geometry":{"coordinates":[-85.259419,35.005809],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":6,"incident_status":"OUTAGE_REPORTED","latitude":35.005809,"longitude":-85.259419},"type":"Feature"},
+{"geometry":{"coordinates":[-85.228095,35.232412],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":11,"incident_status":"EN_ROUTE","latitude":35.232412,"longitude":-85.228095},"type":"Feature"},
+{"geometry":{"coordinates":[-85.22909,35.235168],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":1,"incident_status":"EN_ROUTE","latitude":35.235168,"longitude":-85.22909},"type":"Feature"}
 ]}
