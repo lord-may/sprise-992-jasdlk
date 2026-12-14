@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-85.881208,31.611008],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T18:29:02-06:00","outageName":"45210027","outagePoint":{"lat":31.611007933674916,"lng":-85.88120775280466},"outageRecID":"2026-12-13-0139","outageStartTime":"2026-12-13T18:26:09-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"},
+{"geometry":{"coordinates":[-85.873197,31.48289],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":547,"customersOutNow":547,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-13T18:39:26.843-06:00","outageName":"N200","outagePoint":{"lat":31.482889798519484,"lng":-85.87319719762287},"outageRecID":"2026-12-13-0144","outageStartTime":"2026-12-13T18:32:07-06:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
