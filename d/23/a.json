@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-86.426455,35.924939],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797262200000,"id":"871056","nbrOut":1,"planned":false,"timeOff":1797256455477},"type":"Feature"},
-{"geometry":{"coordinates":[-86.17428,36.143814],"type":"Point"},"properties":{"crewAssigned":true,"id":"871064","nbrOut":1,"planned":false,"timeOff":1797258996081},"type":"Feature"},
-{"geometry":{"coordinates":[-86.504393,35.941399],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797262800000,"id":"871067","nbrOut":2,"planned":true,"timeOff":1797259349000},"type":"Feature"},
-{"geometry":{"coordinates":[-86.896193,35.923135],"type":"Point"},"properties":{"crewAssigned":true,"id":"871069","nbrOut":1,"planned":true,"timeOff":1797259457000},"type":"Feature"}
+{"geometry":{"coordinates":[-86.174244,36.143183],"type":"Point"},"properties":{"crewAssigned":true,"id":"871064","nbrOut":1,"planned":false,"timeOff":1797258996081},"type":"Feature"},
+{"geometry":{"coordinates":[-86.896193,35.923135],"type":"Point"},"properties":{"crewAssigned":true,"id":"871069","nbrOut":1,"planned":true,"timeOff":1797259457000},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-86.515227,35.898528],[-86.515254,35.898688],[-86.515856,35.898681],[-86.515766,35.898543],[-86.515227,35.898528]]],"type":"Polygon"},{"coordinates":[-86.515514,35.898616],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"estimateTime":1797264000000,"id":"871073","nbrOut":4,"planned":true,"timeOff":1797260424000},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-86.515317,35.899103],[-86.515227,35.899584],[-86.515703,35.899664],[-86.51573,35.899161],[-86.515317,35.899103]]],"type":"Polygon"},{"coordinates":[-86.515496,35.899387],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"estimateTime":1797264600000,"id":"871075","nbrOut":4,"planned":true,"timeOff":1797260785000},"type":"Feature"}
 ]}
