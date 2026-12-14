@@ -1,3 +1,7 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-82.0633,29.16772],"type":"Point"},"properties":{"cause":"","id":2270117,"identifier":"2026-12-14-0500","lastUpdatedTime":1797282210000,"latitude":29.16772,"longitude":-82.0633,"numPeople":4,"startTime":1797273652000,"status":"Assigned","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-82.19592,29.23329],"type":"Point"},"properties":{"cause":"","id":2270208,"identifier":"2026-12-14-0506","lastUpdatedTime":1797282210000,"latitude":29.23329,"longitude":-82.19592,"numPeople":3,"startTime":1797277306000,"status":"Assigned","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-82.19386,29.23328],"type":"Point"},"properties":{"cause":"","id":2270211,"identifier":"2026-12-14-0509","lastUpdatedTime":1797282210000,"latitude":29.23328,"longitude":-82.19386,"numPeople":5,"startTime":1797278456000,"status":"Assigned","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-82.08848,29.15381],"type":"Point"},"properties":{"cause":"","id":2270236,"identifier":"2026-12-14-0512","lastUpdatedTime":1797282210000,"latitude":29.15381,"longitude":-82.08848,"numPeople":1,"startTime":1797281985000,"status":"Assigned","title":"Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-82.08475,29.18154],"type":"Point"},"properties":{"cause":"","id":2270237,"identifier":"2026-12-14-0513","lastUpdatedTime":1797282210000,"latitude":29.18154,"longitude":-82.08475,"numPeople":1,"startTime":1797282057000,"status":"Assumed","title":"Outage"},"type":"Feature"}
 ]}
