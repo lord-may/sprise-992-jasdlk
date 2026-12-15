@@ -1,7 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.360349,30.438579],"type":"Point"},"properties":{"cause":"Unknown","customers":5,"etr":1797328174000,"off":1797320209000,"outagetype":"Medium","region":4,"status":"Crew Assigned","ticket":null},"type":"Feature"},
 {"geometry":{"coordinates":[-84.329869,30.500657],"type":"Point"},"properties":{"cause":"Unknown","customers":172,"etr":1797331584000,"off":1797321239000,"outagetype":"Large","region":4,"status":"Crew Assigned","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.286205,30.39916],"type":"Point"},"properties":{"cause":"Unknown","customers":13,"etr":1797332437000,"off":1797324897000,"outagetype":"Medium","region":4,"status":"Crew Assigned","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.286265,30.39867],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797332402000,"off":1797325202000,"outagetype":"Small","region":4,"status":"Reported","ticket":null},"type":"Feature"},
-{"geometry":{"coordinates":[-84.288678,30.398652],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797332450000,"off":1797325250000,"outagetype":"Small","region":4,"status":"Reported","ticket":null},"type":"Feature"}
+{"geometry":{"coordinates":[-84.285937,30.397609],"type":"Point"},"properties":{"cause":"Unknown","customers":47,"etr":1797332437000,"off":1797324897000,"outagetype":"Medium","region":4,"status":"Crew Assigned","ticket":null},"type":"Feature"},
+{"geometry":{"coordinates":[-84.287204,30.398721],"type":"Point"},"properties":{"cause":"Unknown","customers":1,"etr":1797332877000,"off":1797325677000,"outagetype":"Small","region":4,"status":"Reported","ticket":null},"type":"Feature"}
 ]}
