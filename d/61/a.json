@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-90.575567,31.577302],"type":"Point"},"properties":{"cause":"MAINTENANCE-ROW CREW","crewAssigned":true,"estimateTime":1797364800000,"id":"696065","nbrOut":523,"planned":false,"timeOff":1797353025445},"type":"Feature"},
 {"geometry":{"coordinates":[-91.357317,31.594306],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797365700000,"id":"696078","nbrOut":4,"planned":false,"timeOff":1797354065256},"type":"Feature"},
-{"geometry":{"coordinates":[-90.502184,31.78327],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1797365700000,"id":"696079","nbrOut":1,"planned":false,"timeOff":1797354454961},"type":"Feature"},
+{"geometry":{"coordinates":[-90.502184,31.78327],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797365700000,"id":"696079","nbrOut":1,"planned":false,"timeOff":1797354454961},"type":"Feature"},
 {"geometry":{"coordinates":[-91.319866,31.626399],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797366600000,"id":"696080","nbrOut":1,"planned":false,"timeOff":1797355838519},"type":"Feature"}
 ]}
