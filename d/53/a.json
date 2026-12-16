@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-85.958011,37.844733],[-85.958002,37.844733],[-85.95802,37.844733],[-85.958011,37.844733]]],"type":"Polygon"},{"coordinates":[-85.958011,37.844733],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"pole change","estimateTime":1797444900000,"id":"469384","nbrOut":3,"planned":false,"timeOff":1797426398000},"type":"Feature"},
-{"geometry":{"coordinates":[-85.96712,37.833801],"type":"Point"},"properties":{"estimateTime":1797436800000,"id":"469385","nbrOut":1,"planned":false,"timeOff":1797429242000},"type":"Feature"},
-{"geometry":{"coordinates":[-85.935742,37.737703],"type":"Point"},"properties":{"comment":"Opening transformer to cut service loose","estimateTime":1797443100000,"id":"469395","nbrOut":1,"planned":false,"timeOff":1797435846000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-85.958011,37.844733],[-85.958002,37.844733],[-85.95802,37.844733],[-85.958011,37.844733]]],"type":"Polygon"},{"coordinates":[-85.958011,37.844733],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"pole change","estimateTime":1797444900000,"id":"469384","nbrOut":3,"planned":false,"timeOff":1797426398000},"type":"Feature"}
 ]}
