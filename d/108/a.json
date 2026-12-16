@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.570274,33.913371],"type":"Point"},"properties":{"Cause":"Undefined","CustomersOut":6,"Description":"Observation type: Power Out\nObservation range: Only my power is out\nObservation: I dont know why my power is out?\n","Duration":56,"EstOutageTimeRemaining":148,"Feeder":"1204","OBJECTID":1,"OutageID":63772,"Status":"Assessing Situation"},"type":"Feature"}
+{"geometry":{"coordinates":[-84.570274,33.913371],"type":"Point"},"properties":{"Cause":"Undefined","CustomersOut":6,"Description":"Observation type: Power Out\nObservation range: Only my power is out\nObservation: I dont know why my power is out?\n","Duration":72,"EstOutageTimeRemaining":132,"Feeder":"1204","OBJECTID":1,"OutageID":63772,"Status":"Assessing Situation"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.4854,33.915972],"type":"Point"},"properties":{"Cause":"Undefined","CustomersOut":31,"Description":"","Duration":5,"EstOutageTimeRemaining":230,"Feeder":"1101","OBJECTID":2,"OutageID":63773,"Status":"Assessing Situation"},"type":"Feature"}
 ]}
