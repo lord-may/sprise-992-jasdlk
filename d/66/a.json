@@ -1,8 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.802202,35.118753],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729152","nbrOut":1,"planned":false,"timeOff":1797429315343},"type":"Feature"},
 {"geometry":{"coordinates":[-84.915516,35.193212],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely hang switches. Thank you for your patience.","crewAssigned":true,"id":"1729160","nbrOut":54,"planned":false,"timeOff":1797432767772},"type":"Feature"},
 {"geometry":{"coordinates":[-84.691234,35.397867],"type":"Point"},"properties":{"crewAssigned":true,"id":"1729173","nbrOut":1,"planned":false,"timeOff":1797437423081},"type":"Feature"},
-{"geometry":{"coordinates":[-84.722684,35.438578],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729175","nbrOut":2,"planned":false,"timeOff":1797438687179},"type":"Feature"},
+{"geometry":{"coordinates":[-84.722684,35.438578],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729175","nbrOut":2,"planned":false,"timeOff":1797438687179},"type":"Feature"},
 {"geometry":{"coordinates":[-84.85452,35.258383],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729176","nbrOut":1,"planned":false,"timeOff":1797438929667},"type":"Feature"},
-{"geometry":{"coordinates":[-84.834066,35.273741],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729177","nbrOut":1,"planned":false,"timeOff":1797438983637},"type":"Feature"}
+{"geometry":{"coordinates":[-84.847558,35.26563],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729184","nbrOut":54,"planned":false,"timeOff":1797438983637},"type":"Feature"}
 ]}
