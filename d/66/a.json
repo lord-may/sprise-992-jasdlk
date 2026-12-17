@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-84.961492,36.054637],"type":"Point"},"properties":{"comment":"A crew is assigned and working to investigate a possible voltage issue. Thank you for your patience.","crewAssigned":true,"id":"1729217","nbrOut":1,"planned":false,"timeOff":1797517449698},"type":"Feature"},
 {"geometry":{"coordinates":[-84.669755,35.288628],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729226","nbrOut":2,"planned":false,"timeOff":1797520110237},"type":"Feature"},
-{"geometry":{"coordinates":[-85.195862,36.119007],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729230","nbrOut":1,"planned":false,"timeOff":1797523695800},"type":"Feature"}
+{"geometry":{"coordinates":[-85.195862,36.119007],"type":"Point"},"properties":{"comment":"A crew is assigned and will be working to verify report of a damaged junction box.","crewAssigned":true,"id":"1729230","nbrOut":1,"planned":false,"timeOff":1797523695800},"type":"Feature"}
 ]}
