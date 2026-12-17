@@ -1,6 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.048597,34.307033],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","crewAssigned":true,"estimateTime":1797529298000,"id":"1069864","nbrOut":1,"planned":false,"timeOff":1797512856280},"type":"Feature"},
-{"geometry":{"coordinates":[-83.958074,34.20356],"type":"Point"},"properties":{"cause":"Scheduled Maintenance","crewAssigned":true,"estimateTime":1797543900000,"id":"1069871","nbrOut":1,"planned":false,"timeOff":1797517915176},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-84.039012,34.328253],[-84.03912,34.328713],[-84.039578,34.328609],[-84.039012,34.328253]]],"type":"Polygon"},{"coordinates":[-84.039236,34.328527],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Scheduled Maintenance","crewAssigned":true,"estimateTime":1797528600000,"id":"1069877","nbrOut":3,"planned":false,"timeOff":1797521026000},"type":"Feature"},
 {"geometry":{"coordinates":[-84.451581,34.196093],"type":"Point"},"properties":{"cause":"URD Service-Dig In","crewAssigned":true,"estimateTime":1797533100000,"id":"1069882","nbrOut":1,"planned":false,"timeOff":1797525385000},"type":"Feature"}
 ]}
