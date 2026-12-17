@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-83.264833,33.398339],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":57,"customersOutNow":57,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T10:04:13.07-05:00","outageName":"PC-29058","outagePoint":{"lat":33.39833944236776,"lng":-83.26483311868208},"outageRecID":"2026-12-17-0099","outageStartTime":"2026-12-17T10:02:08-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"},
+{"geometry":{"coordinates":[-83.259141,33.395912],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-17T10:04:06.627-05:00","outageName":"20DB-18","outagePoint":{"lat":33.395912311209244,"lng":-83.25914065431485},"outageRecID":"2026-12-17-0100","outageStartTime":"2026-12-17T10:04:00-05:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
