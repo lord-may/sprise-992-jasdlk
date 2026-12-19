@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-89.83296,35.04219],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1549000,"OUT_CAUSE":" ","STATUS":"Customer Svc is working this single customer outage","TIME_STAMP":"12/19/2026 02:25:09 AM"},"type":"Feature"},
-{"geometry":{"coordinates":[-89.88818,35.11401],"type":"Point"},"properties":{"CUR_CUST_AFF":343,"EST_REPAIR_TIME":"","IMPACT":"A Couple of Neighborhoods","OUTAGE_NO":1549001,"OUT_CAUSE":" ","STATUS":"Trouble Shooter is determining repairs required","TIME_STAMP":"12/19/2026 02:35:05 AM"},"type":"Feature"},
 {"geometry":{"coordinates":[-89.8968,35.11174],"type":"Point"},"properties":{"CUR_CUST_AFF":377,"EST_REPAIR_TIME":"","IMPACT":"A Couple of Neighborhoods","OUTAGE_NO":1549003,"OUT_CAUSE":" ","STATUS":"Trouble Shooter is determining repairs required","TIME_STAMP":"12/19/2026 02:43:26 AM"},"type":"Feature"},
-{"geometry":{"coordinates":[-89.90164,35.11048],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1549007,"OUT_CAUSE":" ","STATUS":"Waiting to be analyzed","TIME_STAMP":"12/19/2026 02:50:25 AM"},"type":"Feature"}
+{"geometry":{"coordinates":[-89.90164,35.11048],"type":"Point"},"properties":{"CUR_CUST_AFF":1,"EST_REPAIR_TIME":"","IMPACT":"Single Customer","OUTAGE_NO":1549007,"OUT_CAUSE":" ","STATUS":"Customer Svc is working this single customer outage","TIME_STAMP":"12/19/2026 02:50:25 AM"},"type":"Feature"}
 ]}
