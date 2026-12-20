@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.754565,35.736008],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729417","nbrOut":1,"planned":false,"timeOff":1797799824734},"type":"Feature"},
-{"geometry":{"coordinates":[-84.754529,35.74004],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729418","nbrOut":3,"planned":false,"timeOff":1797799682324},"type":"Feature"},
-{"geometry":{"coordinates":[-84.748798,35.744918],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729419","nbrOut":1,"planned":false,"timeOff":1797799928481},"type":"Feature"},
-{"geometry":{"coordinates":[-84.750316,35.744131],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729420","nbrOut":9,"planned":false,"timeOff":1797799564694},"type":"Feature"},
-{"geometry":{"coordinates":[-84.747998,35.748614],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729421","nbrOut":3,"planned":false,"timeOff":1797799767820},"type":"Feature"}
+{"geometry":{"coordinates":[-84.758419,35.73102],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729422","nbrOut":120,"planned":false,"timeOff":1797799564694},"type":"Feature"},
+{"geometry":{"coordinates":[-84.690263,35.372615],"type":"Point"},"properties":{"comment":"A crew is assigned and will be working to verify report of flickering lights.","crewAssigned":true,"id":"1729423","nbrOut":1,"planned":false,"timeOff":1797800201131},"type":"Feature"},
+{"geometry":{"coordinates":[-84.750064,35.744123],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729424","nbrOut":1,"planned":false,"timeOff":1797800351145},"type":"Feature"},
+{"geometry":{"coordinates":[-85.206364,35.997861],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729425","nbrOut":1,"planned":false,"timeOff":1797800965251},"type":"Feature"}
 ]}
