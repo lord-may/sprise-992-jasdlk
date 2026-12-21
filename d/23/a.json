@@ -1,10 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-86.399443,35.841304],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797868800000,"id":"871908","nbrOut":2,"planned":true,"timeOff":1797862658000},"type":"Feature"},
-{"geometry":{"coordinates":[-86.48322,35.848331],"type":"Point"},"properties":{"crewAssigned":true,"id":"871910","nbrOut":1,"planned":false,"timeOff":1797863347148},"type":"Feature"},
 {"geometry":{"coordinates":[-86.39982,35.841668],"type":"Point"},"properties":{"crewAssigned":true,"id":"871911","nbrOut":1,"planned":true,"timeOff":1797863419000},"type":"Feature"},
 {"geometry":{"coordinates":[-86.761545,35.85187],"type":"Point"},"properties":{"crewAssigned":true,"id":"871913","nbrOut":1,"planned":false,"timeOff":1797864034719},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-86.509415,36.161664],[-86.509397,36.161679],[-86.509388,36.161693],[-86.509388,36.161715],[-86.509406,36.161715],[-86.509433,36.161715],[-86.509451,36.161715],[-86.509451,36.161701],[-86.50946,36.161664],[-86.509415,36.161664]]],"type":"Polygon"},{"coordinates":[-86.509424,36.161693],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"id":"871915","nbrOut":15,"planned":false,"timeOff":1797864149000},"type":"Feature"},
 {"geometry":{"coordinates":[-86.156404,35.872946],"type":"Point"},"properties":{"crewAssigned":true,"id":"871916","nbrOut":1,"planned":false,"timeOff":1797864163000},"type":"Feature"},
 {"geometry":{"coordinates":[-86.491556,36.234048],"type":"Point"},"properties":{"crewAssigned":true,"id":"871918","nbrOut":1,"planned":true,"timeOff":1797864605000},"type":"Feature"},
-{"geometry":{"coordinates":[-86.254257,36.234135],"type":"Point"},"properties":{"crewAssigned":false,"id":"871920","nbrOut":1,"planned":false,"timeOff":1797865685000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-86.254257,36.234135],[-86.254024,36.234352],[-86.255012,36.234925],[-86.254257,36.234135]]],"type":"Polygon"},{"coordinates":[-86.254428,36.234468],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"id":"871921","nbrOut":3,"planned":true,"timeOff":1797865685000},"type":"Feature"}
 ]}
