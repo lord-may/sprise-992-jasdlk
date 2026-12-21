@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-78.326095,36.154839],"type":"Point"},"properties":{"cause":"MAINTENANCE","crewAssigned":true,"estimateTime":1797876000000,"id":"742010","nbrOut":1,"planned":false,"timeOff":1797862077000},"type":"Feature"},
-{"geometry":{"coordinates":[-78.517517,36.097779],"type":"Point"},"properties":{"cause":"UNKNOWN","crewAssigned":true,"estimateTime":1797874567000,"id":"742029","nbrOut":1,"planned":false,"timeOff":1797867367000},"type":"Feature"}
+{"geometry":{"coordinates":[-78.3204,35.889206],"type":"Point"},"properties":{"cause":"UNKNOWN","comment":"A crew has been assigned to the outage affecting your area.","crewAssigned":true,"estimateTime":1797874807000,"id":"742030","nbrOut":1,"planned":false,"timeOff":1797867607000},"type":"Feature"},
+{"geometry":{"coordinates":[-78.633777,36.055857],"type":"Point"},"properties":{"cause":"MAINTENANCE","crewAssigned":true,"estimateTime":1797875188000,"id":"742031","nbrOut":2,"planned":false,"timeOff":1797867988000},"type":"Feature"}
 ]}
