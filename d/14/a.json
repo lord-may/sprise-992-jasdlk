@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"geometries":[{"coordinates":[[[-80.01114,33.19582],[-80.01268,33.19702],[-80.01311,33.19734],[-80.01263,33.19616],[-80.01201,33.19598],[-80.01114,33.19582]]],"type":"Polygon"},{"coordinates":[-80.01228,33.19643],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":{"EN-US":"Under Investigation"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"On Site","orig":"Arrived"},"cust_a":{"val":5},"etr":"2026-12-22T08:15:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-22T05:14:48Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-80.01085,33.19694],"type":"Point"},"properties":{"cause":{"EN-US":"Under Investigation"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Assigned","orig":"New"},"cust_a":{"mask":5,"val":4},"etr":"2026-12-22T08:15:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2026-12-22T05:14:49Z","title":"Area Outage"},"type":"Feature"}
 ]}
