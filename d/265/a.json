@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-83.320727,33.474292],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":3,"customersOutNow":3,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T09:04:23.677-05:00","outageName":"4FE-24-1","outagePoint":{"lat":33.47429177029376,"lng":-83.32072650498648},"outageRecID":"2026-12-23-0140","outageStartTime":"2026-12-23T09:00:47-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"},
+{"geometry":{"coordinates":[-83.266652,33.265348],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-23T09:03:39.43-05:00","outageName":"5M-15-2","outagePoint":{"lat":33.26534808684032,"lng":-83.26665181150315},"outageRecID":"2026-12-23-0141","outageStartTime":"2026-12-23T09:01:00-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"}
 ]}
