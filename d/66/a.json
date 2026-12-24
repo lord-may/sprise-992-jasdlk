@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.958725,35.709111],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729688","nbrOut":638,"planned":false,"timeOff":1798096939143},"type":"Feature"},
 {"geometry":{"coordinates":[-84.741108,35.237254],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729706","nbrOut":2,"planned":false,"timeOff":1798097881396},"type":"Feature"},
-{"geometry":{"coordinates":[-84.875262,35.703969],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729708","nbrOut":186,"planned":false,"timeOff":1798097018098},"type":"Feature"},
-{"geometry":{"coordinates":[-84.558364,35.770614],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729709","nbrOut":1,"planned":false,"timeOff":1798098777732},"type":"Feature"}
+{"geometry":{"coordinates":[-84.875262,35.703969],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729708","nbrOut":187,"planned":false,"timeOff":1797947148147},"type":"Feature"},
+{"geometry":{"coordinates":[-84.558364,35.770614],"type":"Point"},"properties":{"comment":"A crew has been dispatched to disconnect electricity due to a structure fire.","crewAssigned":true,"id":"1729709","nbrOut":1,"planned":false,"timeOff":1798098777732},"type":"Feature"},
+{"geometry":{"coordinates":[-85.04022,35.68079],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729716","nbrOut":1,"planned":false,"timeOff":1798099723000},"type":"Feature"},
+{"geometry":{"coordinates":[-85.029997,35.669691],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729717","nbrOut":1,"planned":false,"timeOff":1798099728000},"type":"Feature"}
 ]}
