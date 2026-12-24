@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-84.762344,35.995579],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729747","nbrOut":1,"planned":false,"timeOff":1798121594512},"type":"Feature"},
-{"geometry":{"coordinates":[-84.558364,35.770614],"type":"Point"},"properties":{"comment":"Crew has been dispatched to hook power back up to member's barn.","crewAssigned":true,"id":"1729748","nbrOut":1,"planned":false,"timeOff":1798121703451},"type":"Feature"}
+{"geometry":{"coordinates":[-84.558364,35.770614],"type":"Point"},"properties":{"comment":"Crew has been dispatched to hook power back up to member's barn.","crewAssigned":true,"id":"1729748","nbrOut":1,"planned":false,"timeOff":1798121703451},"type":"Feature"},
+{"geometry":{"coordinates":[-84.667042,35.402048],"type":"Point"},"properties":{"comment":"A crew will be assigned and working to investigate the report of a possible tree on a line. No power outages are associated with this report. Thank you for your patience.","crewAssigned":false,"id":"1729749","nbrOut":1,"planned":false,"timeOff":1798122542640},"type":"Feature"}
 ]}
