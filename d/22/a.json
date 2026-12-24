@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.261073,34.982393],"type":"Point"},"properties":{"crew_qty":2,"customer_qty":4,"incident_status":"REPAIR_IN_PROGRESS","latitude":34.982393,"longitude":-85.261073},"type":"Feature"},
-{"geometry":{"coordinates":[-85.032098,34.988466],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":27,"incident_status":"OUTAGE_REPORTED","latitude":34.988466,"longitude":-85.032098},"type":"Feature"},
-{"geometry":{"coordinates":[-85.396774,34.992427],"type":"Point"},"properties":{"crew_qty":2,"customer_qty":13,"incident_status":"REPAIR_IN_PROGRESS","latitude":34.992427,"longitude":-85.396774},"type":"Feature"}
+{"geometry":{"coordinates":[-85.261173,34.982093],"type":"Point"},"properties":{"crew_qty":2,"customer_qty":4,"incident_status":"REPAIR_IN_PROGRESS","latitude":34.982093,"longitude":-85.261173},"type":"Feature"},
+{"geometry":{"coordinates":[-85.030598,34.987566],"type":"Point"},"properties":{"crew_qty":1,"customer_qty":27,"incident_status":"EN_ROUTE","latitude":34.987566,"longitude":-85.030598},"type":"Feature"},
+{"geometry":{"coordinates":[-85.390274,34.994027],"type":"Point"},"properties":{"crew_qty":2,"customer_qty":13,"incident_status":"REPAIR_IN_PROGRESS","latitude":34.994027,"longitude":-85.390274},"type":"Feature"}
 ]}
