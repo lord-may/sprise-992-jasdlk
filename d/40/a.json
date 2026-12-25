@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-81.161717,26.719986],"type":"Point"},"properties":{"comment":"We are aware of the outage in the area. Crews have been dispatched.","id":"520143","nbrOut":10,"planned":false,"timeOff":1798162842590},"type":"Feature"},
-{"geometry":{"coordinates":[-81.45729,27.398429],"type":"Point"},"properties":{"id":"520144","nbrOut":1,"planned":false,"timeOff":1798165990953},"type":"Feature"},
-{"geometry":{"coordinates":[-81.054332,26.463077],"type":"Point"},"properties":{"id":"520145","nbrOut":1,"planned":false,"timeOff":1798166038493},"type":"Feature"}
+{"geometry":{"coordinates":[-81.45729,27.398429],"type":"Point"},"properties":{"comment":"We are aware of the outage in the area. Crews have been dispatched.","id":"520144","nbrOut":1,"planned":false,"timeOff":1798165990953},"type":"Feature"},
+{"geometry":{"coordinates":[-81.054332,26.463077],"type":"Point"},"properties":{"comment":"We are aware of the outage in the area.","id":"520145","nbrOut":1,"planned":false,"timeOff":1798166038493},"type":"Feature"}
 ]}
