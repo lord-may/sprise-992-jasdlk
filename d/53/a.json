@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-85.752863,37.807375],[-85.749736,37.811939],[-85.748317,37.820185],[-85.748191,37.821419],[-85.749278,37.826826],[-85.752863,37.807375]]],"type":"Polygon"},{"coordinates":[-85.75015,37.816771],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Car vs. pole","estimateTime":1798265700000,"id":"469548","nbrOut":12,"planned":false,"timeOff":1798257733000},"type":"Feature"},
-{"geometry":{"coordinates":[-85.833998,37.710553],"type":"Point"},"properties":{"estimateTime":1798277400000,"id":"469613","nbrOut":1,"planned":false,"timeOff":1798269872000},"type":"Feature"}
+{"geometry":{"coordinates":[-85.833998,37.710553],"type":"Point"},"properties":{"id":"469613","nbrOut":1,"planned":false,"timeOff":1798253035000},"type":"Feature"}
 ]}
