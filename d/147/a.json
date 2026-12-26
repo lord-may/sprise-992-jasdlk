@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-86.421709,36.376706],"type":"Point"},"properties":{"affectedCustomers":1,"boundary":null,"caseNumber":"20261226-C000001","cause":null,"county":"Gallatin","crewStatus":null,"elementType":"METERBASE","etor":null,"failure":null,"isCrewAssigned":null,"latitude":36.37670628,"longitude":-86.421709,"messageToCustomers":"","otherReason":null,"phase":"ABC","region":"SE","startedOn":"2026-12-26T07:12:25","state":"","status":"Predicted","totalImpactedCustomers":1,"weather":null},"type":"Feature"},
+{"geometry":{"coordinates":[-86.421883,36.375285],"type":"Point"},"properties":{"affectedCustomers":1,"boundary":null,"caseNumber":"20261226-C000002","cause":null,"county":"Gallatin","crewStatus":null,"elementType":"METERBASE","etor":null,"failure":null,"isCrewAssigned":null,"latitude":36.37528535,"longitude":-86.421883,"messageToCustomers":"","otherReason":null,"phase":"ABC","region":"SE","startedOn":"2026-12-26T07:16:31","state":"","status":"Predicted","totalImpactedCustomers":1,"weather":null},"type":"Feature"}
 ]}
