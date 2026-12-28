@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-84.568578,35.745618],"type":"Point"},"properties":{"crewAssigned":true,"id":"1729832","nbrOut":1,"planned":false,"timeOff":1798464066428},"type":"Feature"}
+{"geometry":{"coordinates":[-84.568578,35.745618],"type":"Point"},"properties":{"crewAssigned":true,"id":"1729832","nbrOut":1,"planned":false,"timeOff":1798464066428},"type":"Feature"},
+{"geometry":{"coordinates":[-85.1116,35.16805],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1729843","nbrOut":6,"planned":false,"timeOff":1798470715536},"type":"Feature"},
+{"geometry":{"coordinates":[-84.866872,35.364271],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729845","nbrOut":1,"planned":false,"timeOff":1798471158926},"type":"Feature"}
 ]}
