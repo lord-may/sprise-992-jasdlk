@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-84.552408,35.778129],"type":"Point"},"properties":{"comment":"A crew is assigned and working to restore the power outage in your area. This outage is necessary to allow crews to safely complete a task. Thank you for your patience.","crewAssigned":true,"id":"1729923","nbrOut":1,"planned":false,"timeOff":1798552838730},"type":"Feature"},
-{"geometry":{"coordinates":[-85.039672,35.942272],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1729952","nbrOut":38,"planned":false,"timeOff":1798561043245},"type":"Feature"},
-{"geometry":{"coordinates":[-84.898241,35.908715],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729953","nbrOut":1,"planned":false,"timeOff":1798563155351},"type":"Feature"}
+{"geometry":{"coordinates":[-84.898241,35.908715],"type":"Point"},"properties":{"comment":"A crew has been dispatched to disconnect electricity due to a structure fire.","crewAssigned":true,"id":"1729953","nbrOut":1,"planned":false,"timeOff":1798563155351},"type":"Feature"}
 ]}
