@@ -1,3 +1,6 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-85.105456,35.162234],"type":"Point"},"properties":{"comment":"This is a message from Volunteer Energy Cooperative. Please be advised that a planned power outage will occur in your area on Wednesday, December 30th beginning at 9:00 AM and lasting until approximately 10:00 AM. This outage is necessary to allow crews to safely install equipment. We apologize for any inconvenience and appreciate your patience. Thank you.","crewAssigned":true,"id":"1729957","nbrOut":21,"planned":true,"timeOff":1798639200000},"type":"Feature"},
+{"geometry":{"coordinates":[-84.813521,35.490818],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729981","nbrOut":1,"planned":false,"timeOff":1798639205486},"type":"Feature"},
+{"geometry":{"coordinates":[-85.030303,36.056555],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729982","nbrOut":1,"planned":false,"timeOff":1798639599687},"type":"Feature"},
+{"geometry":{"coordinates":[-84.789285,35.515821],"type":"Point"},"properties":{"crewAssigned":false,"id":"1729983","nbrOut":1,"planned":false,"timeOff":1798639709000},"type":"Feature"}
 ]}
