@@ -1,7 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-76.858373,37.991308],"type":"Point"},"properties":{"crewAssigned":true,"id":"303391","nbrOut":1,"planned":false,"timeOff":1798641604000},"type":"Feature"},
-{"geometry":{"coordinates":[-76.503611,37.685868],"type":"Point"},"properties":{"crewAssigned":false,"id":"303393","nbrOut":1,"planned":false,"timeOff":1798643226555},"type":"Feature"},
-{"geometry":{"coordinates":[-76.486004,37.693275],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1798654079000,"id":"303394","nbrOut":2,"planned":false,"timeOff":1798643285044},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-77.337346,38.323762],[-77.337715,38.324918],[-77.337706,38.324403],[-77.337625,38.324128],[-77.337346,38.323762]]],"type":"Polygon"},{"coordinates":[-77.337589,38.324304],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"id":"303396","nbrOut":4,"planned":false,"timeOff":1798643450129},"type":"Feature"},
+{"geometry":{"coordinates":[-76.858373,37.991308],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1798655306000,"id":"303391","nbrOut":1,"planned":false,"timeOff":1798641604000},"type":"Feature"},
+{"geometry":{"coordinates":[-76.503611,37.685868],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1798655856000,"id":"303393","nbrOut":1,"planned":false,"timeOff":1798643226555},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-77.337346,38.323762],[-77.337715,38.324918],[-77.337706,38.324403],[-77.337625,38.324128],[-77.337346,38.323762]]],"type":"Polygon"},{"coordinates":[-77.337589,38.324304],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"estimateTime":1798662511000,"id":"303396","nbrOut":4,"planned":false,"timeOff":1798643450129},"type":"Feature"},
 {"geometry":{"coordinates":[-76.557267,37.724914],"type":"Point"},"properties":{"crewAssigned":false,"id":"303399","nbrOut":1,"planned":false,"timeOff":1798644308320},"type":"Feature"}
 ]}
