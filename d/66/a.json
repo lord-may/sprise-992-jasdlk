@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.268356,36.143132],"type":"Point"},"properties":{"comment":"A crew is assigned and will be working to troubleshoot the cause of this issue.","crewAssigned":true,"id":"1730072","nbrOut":1,"planned":false,"timeOff":1798754827755},"type":"Feature"},
 {"geometry":{"coordinates":[-84.888917,36.000303],"type":"Point"},"properties":{"crewAssigned":true,"id":"1730073","nbrOut":1,"planned":false,"timeOff":1798756342494},"type":"Feature"},
-{"geometry":{"coordinates":[-84.73376,35.06192],"type":"Point"},"properties":{"crewAssigned":false,"id":"1730074","nbrOut":1,"planned":false,"timeOff":1798756570908},"type":"Feature"}
+{"geometry":{"coordinates":[-84.73376,35.06192],"type":"Point"},"properties":{"comment":"A crew is assigned and is working to troubleshoot the cause of this outage. Thank you for your patience.","crewAssigned":true,"id":"1730074","nbrOut":1,"planned":false,"timeOff":1798756570908},"type":"Feature"},
+{"geometry":{"coordinates":[-85.108914,35.999409],"type":"Point"},"properties":{"crewAssigned":false,"id":"1730075","nbrOut":1,"planned":false,"timeOff":1798757313751},"type":"Feature"}
 ]}
