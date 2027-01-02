@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-82.150197,28.064711],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2027-01-02T14:50:00","incidentId":"A202700203305","polygonCenter":[-82.15019656436812,28.064711205156904],"reason":"Pending Investigation","status":"We're working onsite","updateTime":"2027-01-02T11:35:12"}},"type":"Feature"},
-{"geometry":{"coordinates":[-82.38065,27.91817],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2027-01-02T14:20:00","incidentId":"A202700203120","polygonCenter":[-82.3806500008167,27.918169996773756],"reason":"Pending Investigation","status":"We're working onsite","updateTime":"2027-01-02T11:35:12"}},"type":"Feature"}
+{"geometry":{"coordinates":[-82.38065,27.91817],"type":"Point"},"properties":{"_source":{"customerCount":1,"estimatedTimeOfRestoration":"2027-01-02T14:20:00","incidentId":"A202700203120","polygonCenter":[-82.3806500008167,27.918169996773756],"reason":"Under investigation","status":"We're working onsite","updateTime":"2027-01-02T11:50:12"}},"type":"Feature"}
 ]}
