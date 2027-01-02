@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-79.442433,33.639034],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-02T14:04:37.073-06:00","outageName":"1884-H","outagePoint":{"lat":33.63903437129489,"lng":-79.442432752615},"outageRecID":"2027-01-02-0016","outageStartTime":"2027-01-02T13:57:57-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"},
+{"geometry":{"coordinates":[-79.807025,33.70237],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":false,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2027-01-02T14:04:15.61-06:00","outageName":"1604-16","outagePoint":{"lat":33.7023700801965,"lng":-79.80702460506315},"outageRecID":"2027-01-02-0017","outageStartTime":"2027-01-02T14:03:51-06:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}
